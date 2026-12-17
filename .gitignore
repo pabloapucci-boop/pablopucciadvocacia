@@ -1,0 +1,13 @@
+# Dependências e build
+node_modules
+dist
+dist-ssr
+*.local
+
+# Vercel
+.vercel
+
+# Backups locais e sistema
+_backup_*
+.DS_Store
+*.log

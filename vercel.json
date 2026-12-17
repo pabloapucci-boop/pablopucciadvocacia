@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/:tema(rescisao-indireta|sem-carteira|horas-extras|acidente-de-trabalho|justa-causa|verbas-rescisorias|privacidade)",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/:tema(rescisao-indireta|sem-carteira|horas-extras|acidente-de-trabalho|justa-causa|verbas-rescisorias|privacidade)/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/calculadoras",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/calculadoras/:slug*",
+      "destination": "/index.html"
+    }
+  ]
+}
